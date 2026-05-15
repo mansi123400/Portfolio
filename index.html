@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <title>Mansi Soni | Builder</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-brand">Mansi<span>.build</span></div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Optional Theme Toggle, but keeping it dark by default -->
+        <a href="#contact" class="btn btn-primary btn-small">Let's Connect</a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- [1] HERO SECTION -->
+      <section id="hero" class="hero-section">
+        <div class="hero-content">
+          <h1 class="glitch" data-text="Hi, I'm Mansi Soni">Hi, I'm Mansi Soni</h1>
+          <div class="typewriter-container">
+            <span class="typewriter-prefix">> </span>
+            <span id="typewriter" class="typewriter-text"></span>
+          </div>
+          <p class="tagline">I build things that live on the web — from AI platforms to browser games, entirely from scratch.</p>
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary">View My Work <span class="arrow">↓</span></a>
+            <a href="javascript:void(0)" class="btn btn-glass">Download Resume</a>
+          </div>
+        </div>
+        
+        <div class="scroll-indicator">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+          <span class="scroll-text">Scroll Down</span>
+        </div>
+      </section>
+
+      <!-- [2] ABOUT SECTION -->
+      <section id="about" class="about-section hidden-element">
+        <div class="section-header">
+          <h2 class="section-title">01. About Me</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="about-container">
+          <div class="about-bio glass-panel">
+            <p>I'm a B.Tech CSE student (Batch 2024–2028) at JIET Jodhpur, passionate about building real-world projects across AI, web development, and cybersecurity.</p>
+            <p>I believe in building from first principles. Whether it's crafting a Ludo game in a single HTML file without frameworks, or engineering full-stack platforms with generative AI, I write code that matters.</p>
+            <div class="stats-row">
+              <div class="stat">
+                <span class="stat-number">7.49</span>
+                <span class="stat-label">CGPA</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">Semester</span>
+                <span class="stat-label">IV</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-skills">
+            <div class="skill-category glass-panel">
+              <h3>Languages</h3>
+              <div class="skill-pills">
+                <span class="pill">C</span>
+                <span class="pill">Python</span>
+                <span class="pill">Java</span>
+                <span class="pill">SQL</span>
+              </div>
+            </div>
+            
+            <div class="skill-category glass-panel">
+              <h3>Web</h3>
+              <div class="skill-pills">
+                <span class="pill">HTML5</span>
+                <span class="pill">CSS3</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">React</span>
+                <span class="pill">Next.js</span>
+                <span class="pill">TypeScript</span>
+                <span class="pill">Node.js</span>
+                <span class="pill">Express.js</span>
+              </div>
+            </div>
+            
+            <div class="skill-category glass-panel">
+              <h3>AI/ML</h3>
+              <div class="skill-pills">
+                <span class="pill">Scikit-learn</span>
+                <span class="pill">Pandas</span>
+                <span class="pill">NLP</span>
+                <span class="pill">Streamlit</span>
+                <span class="pill">Generative AI</span>
+                <span class="pill">Prompt Engineering</span>
+              </div>
+            </div>
+            
+            <div class="skill-category glass-panel">
+              <h3>Cybersecurity & Tools</h3>
+              <div class="skill-pills">
+                <span class="pill">Ethical Hacking</span>
+                <span class="pill">Kali Linux</span>
+                <span class="pill">Nmap</span>
+                <span class="pill">Git/GitHub</span>
+                <span class="pill">Docker</span>
+                <span class="pill">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- [3] PROJECTS SECTION -->
+      <section id="projects" class="projects-section hidden-element">
+        <div class="section-header">
+          <h2 class="section-title">02. Featured Work</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Fairy Ludo -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #7b61ff, #00c8ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>Fairy Ludo</h3>
+              <p>Antigravity-themed 4-player Ludo with zero dependencies — built in a single .html file.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- NeuropPrompt -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #050a15, #00c8ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>NeuropPrompt</h3>
+              <p>Futuristic AI learning platform for Generative AI, Prompt Engineering & RAG.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Generative AI</span>
+                <span class="tech-tag">Prompt Eng</span>
+                <span class="tech-tag">RAG</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- ModerashieldAI -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #ff3366, #7b61ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>ModerashieldAI</h3>
+              <p>AI content moderation system with severity scoring & analytics dashboard.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">AI API</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- Stock Market Dashboard -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #00c8ff, #0a0f1e);"></div>
+            </div>
+            <div class="project-content">
+              <h3>Stock Market Dashboard</h3>
+              <p>Real-time stock charts with RSI/MACD/Bollinger Bands — 100% free open-source APIs.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Pandas</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- Vibe Checker -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #7b61ff, #111);"></div>
+            </div>
+            <div class="project-content">
+              <h3>Vibe Checker</h3>
+              <p>ML app that predicts if a reseller flip is a Big W or Major L.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-learn</span>
+                <span class="tech-tag">Random Forest</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- AuraCinema -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #111, #00c8ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>AuraCinema</h3>
+              <p>AI movie discovery platform — type a vibe, get posters, ratings & genre filters.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Cosine Similarity</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- CampusSphere -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #0a0f1e, #7b61ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>CampusSphere</h3>
+              <p>Full-stack campus event platform — registrations, certificates & organizer analytics.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- AI Language Detector -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #00c8ff, #ff3366);"></div>
+            </div>
+            <div class="project-content">
+              <h3>AI Language Detector</h3>
+              <p>NLP system that detects and filters inappropriate language in real-time.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Machine Learning</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- Microplastic Detector -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #7b61ff, #050a15);"></div>
+            </div>
+            <div class="project-content">
+              <h3>Microplastic Detector</h3>
+              <p>ML image analysis tool to detect microplastics in food packets.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Image Processing</span>
+                <span class="tech-tag">AI/ML</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- Gesture Recognition Glove -->
+          <div class="project-card glass-panel" data-glow>
+            <div class="project-image-container">
+              <div class="project-image" style="background: linear-gradient(135deg, #111, #7b61ff);"></div>
+            </div>
+            <div class="project-content">
+              <h3>Gesture Recognition Glove</h3>
+              <p>Wearable sign-to-speech glove using flex sensors and Arduino.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Arduino</span>
+                <span class="tech-tag">Flex Sensors</span>
+                <span class="tech-tag">Python</span>
+              </div>
+              <a href="javascript:void(0)" class="project-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- [4] ACHIEVEMENTS & CERTIFICATIONS -->
+      <section id="achievements" class="achievements-section hidden-element">
+        <div class="section-header">
+          <h2 class="section-title">03. Milestones</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="timeline">
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">3rd Place</div>
+            <h3>Advanced Bash Ideathon</h3>
+            <p>JIET Jodhpur</p>
+          </div>
+          
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">In Progress</div>
+            <h3>Ethical Hacking Course</h3>
+            <p>Tutedude</p>
+          </div>
+          
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <h3>Soft Skills Development</h3>
+            <p>NPTEL, IIT/IISc</p>
+          </div>
+          
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <h3>Ethics in Engineering Practices</h3>
+            <p>NPTEL, IIT/IISc</p>
+          </div>
+
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2026</div>
+            <h3>Emotional Intelligence</h3>
+            <p>NPTEL, IIT/IISc</p>
+          </div>
+          
+          <div class="timeline-item glass-panel">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Certificate</div>
+            <h3>In-House Industrial Training</h3>
+            <p>JIET</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- [5] CONTACT -->
+      <section id="contact" class="contact-section hidden-element">
+        <div class="section-header">
+          <h2 class="section-title">04. What's Next?</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="contact-container">
+          <div class="contact-text">
+            <h3>Let's build something great.</h3>
+            <p>Always building. Always shipping. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            
+            <div class="social-links">
+              <a href="mailto:mansisoni032007@gmail.com" class="social-link glass-panel">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>Email</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mansi-soni-8a8881353" target="_blank" class="social-link glass-panel">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/mansi123400" target="_blank" class="social-link glass-panel">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+            <div class="contact-details mt-4">
+               <p class="font-mono" style="color: var(--accent-blue)">+91 8209616150</p>
+               <p class="font-mono" style="color: var(--accent-violet)">Jodhpur, Rajasthan</p>
+            </div>
+          </div>
+          
+          <form class="contact-form glass-panel">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Let's build something..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Designed & Built by Mansi Soni</p>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal-overlay">
+      <div class="modal-content glass-panel">
+        <button class="modal-close">&times;</button>
+        <div class="modal-body">
+          <h2 id="modal-title">Project Title</h2>
+          <div id="modal-tech" class="project-tech mt-4"></div>
+          <p id="modal-desc" class="mt-4" style="margin-bottom: 2rem;">Full project description goes here.</p>
+          <a id="modal-link" href="#" target="_blank" class="btn btn-primary">View Source / Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
